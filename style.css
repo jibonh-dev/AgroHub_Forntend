@@ -1,0 +1,31 @@
+/* External styles for AgriHub */
+
+.page-gradient {
+  background: linear-gradient(135deg, rgba(25, 135, 84, 0.12), rgba(21, 115, 71, 0.05));
+}
+
+.page-gradient-strong {
+  background: linear-gradient(135deg, rgba(25, 135, 84, 0.16), rgba(21, 115, 71, 0.06));
+}
+
+/* Existing classes already referenced in HTML (safe defaults) */
+.hero-img {
+  object-fit: cover;
+  height: 70vh;
+  min-height: 420px;
+}
+
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.08) ;
+}
+
+.gallery-img {
+  height: 200px;
+  object-fit: cover;
+}
+
